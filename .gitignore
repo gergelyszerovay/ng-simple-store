@@ -1,0 +1,18 @@
+node_modules/
+dist/
+coverage/
+.turbo/
+/temp
+tsconfig.tsbuildinfo
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+*.local
+
+# The roadmap is printed (`roadmap planning`), never committed
+**/planning/roadmap.md
+
+# Written by install-package-skills and the template sync (the prepare script)
+/.claude/skills
+/.agents/skills

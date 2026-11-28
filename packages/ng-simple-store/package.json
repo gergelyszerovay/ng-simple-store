@@ -1,0 +1,74 @@
+{
+  "name": "ng-simple-store",
+  "version": "0.1.1",
+  "description": "A small Angular store with a signal and an observable of its state: a stricter version of NgRx ComponentStore for agentic development.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Gergely Szerovay",
+  "keywords": [
+    "angular",
+    "store",
+    "state",
+    "signals",
+    "rxjs",
+    "component-store"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gergelyszerovay/ng-simple-store.git",
+    "directory": "packages/ng-simple-store"
+  },
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json",
+    "./skills/*": "./skills/*"
+  },
+  "files": [
+    "dist",
+    "skills",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "NOTICE.md"
+  ],
+  "releaseTools": {
+    "npmName": "ng-simple-store"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "publint": "publint --strict",
+    "prepublishOnly": "pnpm run build"
+  },
+  "peerDependencies": {
+    "@angular/core": ">=19.0.0",
+    "rxjs": "^7.8.0"
+  },
+  "devDependencies": {
+    "@angular/common": "^22.2.6",
+    "@angular/compiler": "^22.2.6",
+    "@angular/core": "^22.2.6",
+    "@angular/platform-browser": "^22.2.6",
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.15.0",
+    "eslint-config-prettier": "^10.1.8",
+    "jsdom": "^31.0.1",
+    "prettier": "^3.10.1",
+    "publint": "^0.3.25",
+    "rxjs": "^7.8.2",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.73.0",
+    "vitest": "^4.1.12"
+  },
+  "changelog": {
+    "group": "ng-simple-store"
+  }
+}

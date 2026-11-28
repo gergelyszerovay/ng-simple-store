@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+pnpm-lock.yaml
+temp/
+# The person's notes
+.notes/
+.claude/skills/
+.agents/skills/
+# A trimmed copy of NgRx's component-store.ts, kept in NgRx's formatting so that it diffs against the original
+packages/ng-simple-store/src/simple-store.ts

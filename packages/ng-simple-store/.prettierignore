@@ -1,0 +1,6 @@
+dist/
+node_modules/
+# The person's notes
+.notes/
+# A trimmed copy of NgRx's component-store.ts, kept in NgRx's formatting so that it diffs against the original
+src/simple-store.ts
